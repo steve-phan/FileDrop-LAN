@@ -14,7 +14,7 @@ After startup, the app prints a LAN URL and an ASCII QR code. Open that URL from
 
 Example terminal output showing the URL and QR code:
 
-![QR code screenshot](./Screenshot\ 2026-04-02\ at\ 09.25.55.png)
+![QR code screenshot](./screenshot.png)
 
 ## Build
 
