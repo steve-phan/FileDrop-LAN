@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FileDrop LAN</title>
+    <style>
+      body {
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+        margin: 24px;
+      }
+      .card {
+        max-width: 720px;
+      }
+      #dropzone {
+        border: 2px dashed #999;
+        border-radius: 14px;
+        padding: 26px;
+        text-align: center;
+        color: #444;
+        background: #fafafa;
+      }
+      #dropzone.dragover {
+        border-color: #333;
+        background: #f0f0f0;
+      }
+      button {
+        padding: 10px 14px;
+        border-radius: 10px;
+        border: 1px solid #ddd;
+        background: #fff;
+        cursor: pointer;
+      }
+      .row {
+        margin-top: 14px;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      #fileList {
+        margin-top: 12px;
+        padding-left: 18px;
+      }
+      #status {
+        margin-top: 12px;
+        white-space: pre-wrap;
+        color: #222;
+      }
+      progress {
+        width: 100%;
+        height: 18px;
+      }
+      .muted {
+        color: #666;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2>FileDrop LAN</h2>
+      <p class="muted">
+        Drag files here (or choose them). The desktop app must be running on the same Wi-Fi/LAN.
+      </p>
+
+      <div id="dropzone" role="button" tabindex="0" aria-label="Drop files here">
+        Drop files to upload
+        <div class="muted" style="margin-top: 8px;">Multiple files supported</div>
+      </div>
+
+      <div class="row">
+        <button id="pickBtn" type="button">Choose files</button>
+        <input id="fileInput" type="file" multiple style="display:none" />
+      </div>
+
+      <div class="row" style="width:100%;">
+        <progress id="progress" value="0" max="100" hidden></progress>
+      </div>
+
+      <ul id="fileList"></ul>
+      <div id="status"></div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+

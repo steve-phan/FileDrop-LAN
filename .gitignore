@@ -1,0 +1,5 @@
+uploads/
+*.tmp
+filedrop-macos
+filedrop-windows.exe
+.DS_Store
